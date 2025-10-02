@@ -1,0 +1,16 @@
+C:\Users\Aluno\Desktop\Luan Quadros\01-10 Atv\Finanças 01-10\Finanças 01-10\bin\Debug\net9.0-windows\Finanças 01-10.exe
+C:\Users\Aluno\Desktop\Luan Quadros\01-10 Atv\Finanças 01-10\Finanças 01-10\bin\Debug\net9.0-windows\Finanças 01-10.deps.json
+C:\Users\Aluno\Desktop\Luan Quadros\01-10 Atv\Finanças 01-10\Finanças 01-10\bin\Debug\net9.0-windows\Finanças 01-10.runtimeconfig.json
+C:\Users\Aluno\Desktop\Luan Quadros\01-10 Atv\Finanças 01-10\Finanças 01-10\bin\Debug\net9.0-windows\Finanças 01-10.dll
+C:\Users\Aluno\Desktop\Luan Quadros\01-10 Atv\Finanças 01-10\Finanças 01-10\bin\Debug\net9.0-windows\Finanças 01-10.pdb
+C:\Users\Aluno\Desktop\Luan Quadros\01-10 Atv\Finanças 01-10\Finanças 01-10\obj\Debug\net9.0-windows\Finanças_01_10.Form1.resources
+C:\Users\Aluno\Desktop\Luan Quadros\01-10 Atv\Finanças 01-10\Finanças 01-10\obj\Debug\net9.0-windows\Finanças 01-10.csproj.GenerateResource.cache
+C:\Users\Aluno\Desktop\Luan Quadros\01-10 Atv\Finanças 01-10\Finanças 01-10\obj\Debug\net9.0-windows\Finanças 01-10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aluno\Desktop\Luan Quadros\01-10 Atv\Finanças 01-10\Finanças 01-10\obj\Debug\net9.0-windows\Finanças 01-10.AssemblyInfoInputs.cache
+C:\Users\Aluno\Desktop\Luan Quadros\01-10 Atv\Finanças 01-10\Finanças 01-10\obj\Debug\net9.0-windows\Finanças 01-10.AssemblyInfo.cs
+C:\Users\Aluno\Desktop\Luan Quadros\01-10 Atv\Finanças 01-10\Finanças 01-10\obj\Debug\net9.0-windows\Finanças 01-10.csproj.CoreCompileInputs.cache
+C:\Users\Aluno\Desktop\Luan Quadros\01-10 Atv\Finanças 01-10\Finanças 01-10\obj\Debug\net9.0-windows\Finanças 01-10.dll
+C:\Users\Aluno\Desktop\Luan Quadros\01-10 Atv\Finanças 01-10\Finanças 01-10\obj\Debug\net9.0-windows\refint\Finanças 01-10.dll
+C:\Users\Aluno\Desktop\Luan Quadros\01-10 Atv\Finanças 01-10\Finanças 01-10\obj\Debug\net9.0-windows\Finanças 01-10.pdb
+C:\Users\Aluno\Desktop\Luan Quadros\01-10 Atv\Finanças 01-10\Finanças 01-10\obj\Debug\net9.0-windows\Finanças 01-10.genruntimeconfig.cache
+C:\Users\Aluno\Desktop\Luan Quadros\01-10 Atv\Finanças 01-10\Finanças 01-10\obj\Debug\net9.0-windows\ref\Finanças 01-10.dll
